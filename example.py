@@ -43,7 +43,9 @@ def format(items):
 class MarkdownAddNumberedNums(sublime_plugin.TextCommand):
 
     def run(self, edit):
-        sels = self.view.sel()
+        # issue #4: format_all=true 时忽略光标位置，从文件开头处理整个文件
+        format_all = self.get_setting('format_all')
+        sels = self.view.sel() if not format_all else [sublime.Region(0)]
         self.log('run insert/update---------------------')
         for sel in sels:
 

@@ -69,6 +69,7 @@ Example: MarkdownNumberedHeaders.sublime-settings
 | dottype           | string  | -       | use to Separate header nums,like 1-2-3   |
 | logging           | boolean | true    | show the runtime log                     |
 | last_number_dot   | string  | .       | the last dot type, like 1-2-3. or 1-2-3- |
+| format_all        | boolean | false   | number the whole file, ignore cursor position |
 
 <a id="4-changelog"></a>
 ## 4. changelog
